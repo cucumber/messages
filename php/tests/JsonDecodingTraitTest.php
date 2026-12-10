@@ -6,15 +6,15 @@ use Cucumber\Messages\DecodingException\MalformedJsonException;
 use Cucumber\Messages\JsonEncodingTrait;
 use Cucumber\Messages\DecodingException\SchemaViolationException;
 use Cucumber\Messages\DecodingException\UnexpectedDecodingException;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\TestCase;
 
 final class JsonDecodingTraitTest extends TestCase
 {
+    #[DoesNotPerformAssertions]
     public function testItCanDecodeSomeJsonToAnObject(): void
     {
         JsonDecodingTraitTestImpl::fromJson('[]');
-
-        self::expectNotToPerformAssertions();
     }
 
     public function testItThrowsIfGivenInvalidJson(): void
