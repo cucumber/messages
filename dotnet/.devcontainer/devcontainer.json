@@ -7,7 +7,7 @@
 	"features": {
 		"ghcr.io/jungaretti/features/make:1": {},
 		"ghcr.io/devcontainers/features/dotnet:2": {
-			"version": "8.0"
+			"version": "10.0"
 		}
 	}
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
