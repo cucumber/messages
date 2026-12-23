@@ -12,7 +12,7 @@ from Cucumber. The protocol aims to decouple various components of the Cucumber 
 ![messages.png](jsonschema/messages.png)
 
 Notes:
- * The image sketches out the general concept, but is incomplete. See [relations.md](jsonschema/relations.md) for a complete visualisation of the relationships between messages. 
+ * The image sketches out the general concept, but is incomplete. See [relations.md](jsonsc.mdhema/relations.md) for a complete visualisation of the relationships between messages. 
  * Markdown and Excel formats are currently not supported and mentioned here as potential future alternative languages to express BDD scenarios.
 
 ## JSON Schema
@@ -120,4 +120,4 @@ You will find examples of Cucumber Messages in the [compatibility-kit](https://g
 
 * [@cucumber/react](https://github.com/cucumber/cucumber-react) - React component that renders Cucumber Messages nicely
   * Used internally by [Cucumber Reports](https://reports.cucumber.io/).
-* [messages-cli] (https://github.com/cucumber/messages-cli) - Command line interface to work with Cucumber Messages
+* [messages-cli](https://github.com/cucumber/messages-cli) - Command line interface to work with Cucumber Messages
