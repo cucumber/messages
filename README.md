@@ -120,3 +120,4 @@ You will find examples of Cucumber Messages in the [compatibility-kit](https://g
 
 * [@cucumber/react](https://github.com/cucumber/cucumber-react) - React component that renders Cucumber Messages nicely
   * Used internally by [Cucumber Reports](https://reports.cucumber.io/).
+* [messages-cli] (https://github.com/cucumber/messages-cli) - Command line interface to work with Cucumber Messages
