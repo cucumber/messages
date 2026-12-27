@@ -9,8 +9,6 @@ on:
       - renovate/**
     paths:
       - dart/**
-      - codegen/**
-      - jsonschema/**
       - testdata/**
       - Makefile
       - .github/**
@@ -19,8 +17,6 @@ on:
       - main
     paths:
       - dart/**
-      - codegen/**
-      - jsonschema/**
       - testdata/**
       - Makefile
       - .github/**
