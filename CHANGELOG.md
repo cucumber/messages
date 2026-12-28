@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 ### Changed
-- [Dart] require Dart 3.9
+- [dart] require Dart 3.9
 - [dart] Increase minimum Dart SDK support to 3.8.0 ([#557](https://github.com/cucumber/messages/pull/557))
 - [.NET] Specs project and devcontainer now use .NET 10, as .NET 8 is out of support. ([#569](https://github.com/cucumber/messages/pull/569))
 
