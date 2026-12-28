@@ -3087,33 +3087,34 @@
         },
         {
             "name": "psalm/plugin-phpunit",
-            "version": "1.4.0",
+            "version": "1.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/psalm-plugin-phpunit.git",
-                "reference": "2f27fe2aa5d2c1b1abf024bfc0f6c45757fc6ebe"
+                "reference": "8171b939fd127ab50e9093db59ed634c304c4f31"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/2f27fe2aa5d2c1b1abf024bfc0f6c45757fc6ebe",
-                "reference": "2f27fe2aa5d2c1b1abf024bfc0f6c45757fc6ebe",
+                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/8171b939fd127ab50e9093db59ed634c304c4f31",
+                "reference": "8171b939fd127ab50e9093db59ed634c304c4f31",
                 "shasum": ""
             },
             "require": {
                 "ext-simplexml": "*",
                 "php": ">=8.2",
                 "psalm/psalm-plugin-api": "^0.5.9",
-                "vimeo/psalm": "^7.49 || dev-master"
+                "vimeo/psalm": "^7.57 || dev-master"
             },
             "conflict": {
                 "phpspec/prophecy": "<1.20.0",
                 "phpspec/prophecy-phpunit": "<2.3.0",
-                "phpunit/phpunit": "<11.0"
+                "phpunit/phpunit": "<12.0"
             },
             "require-dev": {
+                "alies-dev/psalm-tester": "dev-feat/tester-1.1-adoption as 1.0.0",
                 "friendsofphp/php-cs-fixer": "^3.88",
                 "phpspec/prophecy-phpunit": "^2.5",
-                "phpunit/phpunit": "^11.0 || ^12.0 || ^13.0"
+                "phpunit/phpunit": "^12.0 || ^13.0"
             },
             "type": "psalm-plugin",
             "extra": {
@@ -3144,8 +3145,8 @@
                 "issues": "https://github.com/psalm/psalm-plugin-phpunit/issues",
                 "source": "https://github.com/psalm/psalm-plugin-phpunit"
             },
-            "time": "2026-12-25T21:00:06+00:00",
-            "published-time": "2026-12-26T11:46:23+00:00"
+            "time": "2026-12-28T18:10:25+00:00",
+            "published-time": "2026-12-28T18:12:17+00:00"
         },
         {
             "name": "psalm/plugin-symfony",
@@ -7200,16 +7201,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "7.56.1",
+            "version": "7.57.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "76f1cc88c36e5e177ab69f6ffa528c9d895e35a9"
+                "reference": "611568d97c534b7ff0294fd5248c6c649912da8f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/76f1cc88c36e5e177ab69f6ffa528c9d895e35a9",
-                "reference": "76f1cc88c36e5e177ab69f6ffa528c9d895e35a9",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/611568d97c534b7ff0294fd5248c6c649912da8f",
+                "reference": "611568d97c534b7ff0294fd5248c6c649912da8f",
                 "shasum": ""
             },
             "require": {
@@ -7332,8 +7333,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-28T03:45:36+00:00",
-            "published-time": "2026-12-28T04:33:02+00:00"
+            "time": "2026-12-28T13:51:00+00:00",
+            "published-time": "2026-12-28T14:02:57+00:00"
         },
         {
             "name": "webmozart/assert",
