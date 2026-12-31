@@ -3087,16 +3087,16 @@
         },
         {
             "name": "psalm/plugin-phpunit",
-            "version": "1.7.0",
+            "version": "1.7.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/psalm-plugin-phpunit.git",
-                "reference": "1d5a79ec07d253d8ac3b4d3a833d2db84983e52d"
+                "reference": "489d94660e1f701a9ee51668326cec11f7d6dc83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/1d5a79ec07d253d8ac3b4d3a833d2db84983e52d",
-                "reference": "1d5a79ec07d253d8ac3b4d3a833d2db84983e52d",
+                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/489d94660e1f701a9ee51668326cec11f7d6dc83",
+                "reference": "489d94660e1f701a9ee51668326cec11f7d6dc83",
                 "shasum": ""
             },
             "require": {
@@ -3145,8 +3145,8 @@
                 "issues": "https://github.com/psalm/psalm-plugin-phpunit/issues",
                 "source": "https://github.com/psalm/psalm-plugin-phpunit"
             },
-            "time": "2026-12-29T22:27:18+00:00",
-            "published-time": "2026-12-29T22:44:07+00:00"
+            "time": "2026-12-30T22:20:47+00:00",
+            "published-time": "2026-12-30T22:21:18+00:00"
         },
         {
             "name": "psalm/plugin-symfony",
